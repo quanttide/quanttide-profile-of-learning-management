@@ -1,0 +1,13 @@
+# Changelog
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-02
+
+### Added
+
+- 学习管理档案仓初始化：存放各租户学员的学习过程记录
+- 档案结构按租户组织：`{租户}/{学员}/{主题}`，学员目录下以 `videos/`、`images/` 等子目录存放视频、图片等资源
+- 租户 `quanttide-academy`（量潮学院）：学习记录索引与学员李婕菡的 AI 编程阶段 1 学习记录
+- 租户 `quanttide-tech`：学员孟金曼目录与视频资源目录 `videos/`（内容待补充）
+- 旧学习管理档案（学习者档案、训练营 schedule、任务）归档至 quanttide-archive-of-learning-management
