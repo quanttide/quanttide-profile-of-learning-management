@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- README 定位改写：从「各租户学员的学习过程记录」改为一手素材档案，写明存什么、谁消费、什么不放；清单补 liuyueyun 与 fanzhongchen 新版
+
 ### Added
 
 - 新增 `quanttide-tech/fanzhongchen/`：公司首席战略顾问樊仲琛的示例作品「晨巷咖啡馆」记录与单文件 HTML 作品文件
