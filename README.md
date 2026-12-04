@@ -25,7 +25,8 @@ quanttide-tech/
 │   └── videos/                 # AI 编程阶段 1 课时视频（Git LFS）
 └── fanzhongchen/
     ├── README.md               # 顾问信息与作品记录索引
-    ├── chenxiang-cafe.md       # 晨巷咖啡馆示例作品记录（初版与新版）
+    ├── chenxiang-cafe.md       # 晨巷咖啡馆示例作品记录（三版）
     ├── chenxiang-cafe.html     # 作品文件，单文件 HTML 小游戏（初版）
-    └── chenxiang-cafe-v2.html  # 作品文件（新版「雨停之前」）
+    ├── chenxiang-cafe-v2.html  # 作品文件（第二版「雨停之前」）
+    └── chenxiang-cafe-v3.html  # 作品文件（第三版「经营增强版」）
 ```
