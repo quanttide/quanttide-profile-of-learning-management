@@ -5,6 +5,11 @@
 ### Added
 
 - 新增 `quanttide-tech/fanzhongchen/`：公司首席战略顾问樊仲琛的示例作品「晨巷咖啡馆」记录与单文件 HTML 作品文件
+- 晨巷咖啡馆新版「雨停之前」入库（原名 晨巷咖啡馆·雨停之前.html，新增恋爱元素）
+
+### Fixed
+
+- `quanttide-academy/liuyueyun/promo_four_lessons.mp4` 改走 Git LFS（PR 内提交为实体文件，2.5 MB）
 
 ## [0.1.0] - 2026-12-02
 
