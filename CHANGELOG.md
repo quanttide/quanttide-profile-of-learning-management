@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- 新增 `quanttide-tech/fanzhongchen/`：公司首席战略顾问樊仲琛的示例作品「晨巷咖啡馆」记录与单文件 HTML 作品文件
+
 ## [0.1.0] - 2026-12-02
 
 ### Added
