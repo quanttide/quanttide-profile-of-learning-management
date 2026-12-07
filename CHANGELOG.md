@@ -8,6 +8,8 @@
 
 ### Added
 
+- 新增 `quanttide-academy/lijiehan/vibe-creating.md`：AI 创意（创意剪辑）作品记录——短视频《从一句话到一款能玩的游戏》首版与改版、群内评价
+- 新增 `quanttide-tech/mengjinman/vibe-creating.md`：AI 创意（创意视频）作品记录——引导视频《一款游戏是怎么做出来的》；`mengjinman/README.md` 由空文件补为学员信息与记录索引
 - 新增 `quanttide-tech/fanzhongchen/`：公司首席战略顾问樊仲琛的示例作品「晨巷咖啡馆」记录与单文件 HTML 作品文件
 - 晨巷咖啡馆新版「雨停之前」入库（原名 晨巷咖啡馆·雨停之前.html，新增恋爱元素）
 - 晨巷咖啡馆第三版「经营增强版」入库（原名 晨巷咖啡馆·经营增强版.html）

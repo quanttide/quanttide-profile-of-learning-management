@@ -13,7 +13,8 @@ quanttide-academy/
 ├── index.md                    # 量潮学院学习记录索引
 ├── lijiehan/
 │   ├── README.md               # 学员信息与学习记录索引
-│   └── vibe-coding-phase1.md   # AI 编程阶段 1 学习记录，工作一至工作五
+│   ├── vibe-coding-phase1.md   # AI 编程阶段 1 学习记录，工作一至工作五
+│   └── vibe-creating.md        # AI 创意作品记录：创意剪辑《从一句话到一款能玩的游戏》
 └── liuyueyun/
     ├── README.md               # 学员信息与记录索引
     ├── promo_four_lessons.md   # 四节课宣传视频记录
@@ -21,7 +22,8 @@ quanttide-academy/
 
 quanttide-tech/
 ├── mengjinman/
-│   ├── README.md               # 学员信息与记录索引，待补充
+│   ├── README.md               # 学员信息与记录索引
+│   ├── vibe-creating.md        # AI 创意作品记录：引导视频《一款游戏是怎么做出来的》
 │   └── videos/                 # AI 编程阶段 1 课时视频（Git LFS）
 └── fanzhongchen/
     ├── README.md               # 顾问信息与作品记录索引
