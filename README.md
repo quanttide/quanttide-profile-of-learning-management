@@ -15,10 +15,14 @@ quanttide-academy/
 │   ├── README.md               # 学员信息与学习记录索引
 │   ├── vibe-coding-phase1.md   # AI 编程阶段 1 学习记录，工作一至工作五
 │   └── vibe-creating.md        # AI 创意作品记录：创意剪辑《从一句话到一款能玩的游戏》
-└── liuyueyun/
+├── liuyueyun/
+│   ├── README.md               # 学员信息与记录索引
+│   ├── promo_four_lessons.md   # 四节课宣传视频记录
+│   └── promo_four_lessons.mp4  # 四节课宣传视频（Git LFS）
+└── qinyuexin/
     ├── README.md               # 学员信息与记录索引
-    ├── promo_four_lessons.md   # 四节课宣传视频记录
-    └── promo_four_lessons.mp4  # 四节课宣传视频（Git LFS）
+    ├── vibe-creating.md        # AI 创意作品记录：漫画草稿
+    └── vibe-creating-comic.png # 漫画草稿，单张长图 1080 × 7299
 
 quanttide-tech/
 ├── mengjinman/
