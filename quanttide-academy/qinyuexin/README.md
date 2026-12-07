@@ -12,3 +12,4 @@
 - `vibe-creating-comic.png`：漫画草稿，单张长图（1080 × 7299）
 - `vibe-creating-show-not-tell.md`：课堂作业记录——四格漫画《展示，而非告知》
 - `vibe-creating-show-not-tell.jpg`：作业作品图（1339 × 1080）
+- `vibe-creating-show-not-tell-v2-a.jpg` / `-v2-b.jpg`：当晚 21:19 的改版两版（竖版四段 1080 × 1440、横版四格 2000 × 1152）

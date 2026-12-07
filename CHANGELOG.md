@@ -4,6 +4,8 @@
 
 ### Added
 
+- 新增 `quanttide-academy/liuyueyun/vibe-creating-show-not-tell.md`：AI 创意作业记录——刘玥鋆四格《展示，而非告知》（雨夜长椅与水面倒影），附作品图 1800 × 1540；README 由两行记录索引补全
+- `quanttide-academy/qinyuexin/vibe-creating-show-not-tell.md` 补「改版（21:19，两版）」一节，附竖版四段与横版四格两张改版图
 - 新增 `quanttide-tech/zhangguo/`：讲师教学示范作品——四格教学漫画《展示，而非告知 · AI 创意课核心思想》（2026-12-07 课上示范，兼当天作业题面），附作品图 1800 × 1640
 - 新增 `quanttide-academy/qinyuexin/vibe-creating-show-not-tell.md`：课堂作业记录——四格漫画《展示，而非告知》（含作业要求、四格内容、群内顺序讨论），附作品图 `vibe-creating-show-not-tell.jpg`（1339 × 1080）
 
