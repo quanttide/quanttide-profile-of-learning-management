@@ -4,6 +4,7 @@
 
 ### Added
 
+- 新增 `quanttide-tech/zhangguo/`：讲师教学示范作品——四格教学漫画《展示，而非告知 · AI 创意课核心思想》（2026-12-07 课上示范，兼当天作业题面），附作品图 1800 × 1640
 - 新增 `quanttide-academy/qinyuexin/vibe-creating-show-not-tell.md`：课堂作业记录——四格漫画《展示，而非告知》（含作业要求、四格内容、群内顺序讨论），附作品图 `vibe-creating-show-not-tell.jpg`（1339 × 1080）
 
 ## [0.1.1] - 2026-12-07

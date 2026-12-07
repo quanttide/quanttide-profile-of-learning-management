@@ -31,10 +31,14 @@ quanttide-tech/
 │   ├── README.md               # 学员信息与记录索引
 │   ├── vibe-creating.md        # AI 创意作品记录：引导视频《一款游戏是怎么做出来的》
 │   └── videos/                 # AI 编程阶段 1 课时视频（Git LFS）
-└── fanzhongchen/
-    ├── README.md               # 顾问信息与作品记录索引
-    ├── chenxiang-cafe.md       # 晨巷咖啡馆示例作品记录（三版）
-    ├── chenxiang-cafe.html     # 作品文件，单文件 HTML 小游戏（初版）
-    ├── chenxiang-cafe-v2.html  # 作品文件（第二版「雨停之前」）
-    └── chenxiang-cafe-v3.html  # 作品文件（第三版「经营增强版」）
+├── fanzhongchen/
+│   ├── README.md               # 顾问信息与作品记录索引
+│   ├── chenxiang-cafe.md       # 晨巷咖啡馆示例作品记录（三版）
+│   ├── chenxiang-cafe.html     # 作品文件，单文件 HTML 小游戏（初版）
+│   ├── chenxiang-cafe-v2.html  # 作品文件（第二版「雨停之前」）
+│   └── chenxiang-cafe-v3.html  # 作品文件（第三版「经营增强版」）
+└── zhangguo/
+    ├── README.md                               # 讲师信息与记录索引
+    ├── vibe-creating-show-not-tell.md          # 教学漫画记录：四格《展示，而非告知》
+    └── vibe-creating-show-not-tell.jpg         # 教学漫画作品图 1800 × 1640
 ```
