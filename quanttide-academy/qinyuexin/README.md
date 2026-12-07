@@ -8,5 +8,7 @@
 
 ## 记录与作品
 
-- `vibe-creating.md`：AI 创意（漫画）作品记录
+- `vibe-creating.md`：AI 创意（漫画）作品记录——漫画草稿《雨夜、聚餐与出差》
 - `vibe-creating-comic.png`：漫画草稿，单张长图（1080 × 7299）
+- `vibe-creating-show-not-tell.md`：课堂作业记录——四格漫画《展示，而非告知》
+- `vibe-creating-show-not-tell.jpg`：作业作品图（1339 × 1080）

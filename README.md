@@ -20,9 +20,11 @@ quanttide-academy/
 │   ├── promo_four_lessons.md   # 四节课宣传视频记录
 │   └── promo_four_lessons.mp4  # 四节课宣传视频（Git LFS）
 └── qinyuexin/
-    ├── README.md               # 学员信息与记录索引
-    ├── vibe-creating.md        # AI 创意作品记录：漫画草稿
-    └── vibe-creating-comic.png # 漫画草稿，单张长图 1080 × 7299
+    ├── README.md                     # 学员信息与记录索引
+    ├── vibe-creating.md              # AI 创意作品记录：漫画草稿
+    ├── vibe-creating-comic.png       # 漫画草稿，单张长图 1080 × 7299
+    ├── vibe-creating-show-not-tell.md  # 课堂作业记录：四格漫画《展示，而非告知》
+    └── vibe-creating-show-not-tell.jpg # 作业作品图 1339 × 1080
 
 quanttide-tech/
 ├── mengjinman/
